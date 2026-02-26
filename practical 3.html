@@ -1,9 +1,117 @@
-<section>
-<h1>WWF</h1>
-<p>The World Wide Fund for Nature (WWF) is an international organization working on issues regarding the conservation, research and restoration of the environment, formerly named the World Wildlife Fund. WWF was founded in 1961.</p>
-</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Basic HTML5 Webpage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f4f4;
+        }
+        header, section, footer {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        img {
+            width: 200px;
+            border-radius: 10px;
+        }
+        nav a {
+            margin-right: 15px;
+        }
+    </style>
+</head>
+<body>
 
-<section>
-<h1>WWF's Panda symbol</h1>
-<p>The Panda has become the symbol of WWF. The well-known panda logo of WWF originated from a panda named Chi Chi that was transferred from the Beijing Zoo to the London Zoo in the same year of the establishment of WWF.</p>
-</section>
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to My Webpage</h1>
+        <marquee behavior="scroll" direction="left">
+            My name is divya
+        </marquee>
+    </header>
+
+    <!-- Navigation with Internal Links -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#lists">Lists</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About HTML5</h2>
+        <p>
+            <strong>HTML5</strong> is the latest version of HTML. 
+            It supports <em>modern multimedia</em> and 
+            <mark>semantic elements</mark>.
+        </p>
+        <p>
+            Here is an example of <u>underlined text</u>, 
+            <small>small text</small>, and H<sub>2</sub>O using subscript.
+        </p>
+
+        <!-- Image -->
+        <img src="https://cdn.britannica.com/16/234216-050-C66F8665/beagle-hound-dog.jpg" alt="Sample Image">
+    </section>
+
+    <!-- Lists Section -->
+    <section id="lists">
+        <h2>HTML Lists Examples</h2>
+
+        <h3>Unordered List</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <h3>Ordered List</h3>
+        <ol>
+            <li>Learn HTML</li>
+            <li>Practice Coding</li>
+            <li>Build Projects</li>
+        </ol>
+
+        <h3>Description List</h3>
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language</dd>
+
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets</dd>
+
+            <dt>JS</dt>
+            <dd>JavaScript Programming Language</dd>
+        </dl>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Information</h2>
+
+        <p>
+            Visit 
+            <a href="https://www.w3schools.com" target="_blank">
+                W3Schools
+            </a> for more tutorials.
+        </p>
+
+        <p>
+            Send me an email:
+            <a href="mailto:example@email.com">
+                example@email.com
+            </a>
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Basic Webpage. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
